@@ -35,7 +35,7 @@ dependencies = ["mcp>=2.0,<3"]
 test = ["build>=1.2", "pytest>=8", "ruff>=0.11"]
 
 [project.urls]
-Homepage = "https://haoming-luo.github.io/agentfem/"
+Homepage = "https://agentfem.com/"
 Documentation = "https://haoming-luo.github.io/agentfem/agents/"
 Repository = "https://github.com/haoming-luo/agentfem-mcp"
 Issues = "https://github.com/haoming-luo/agentfem-mcp/issues"

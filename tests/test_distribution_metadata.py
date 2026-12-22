@@ -20,7 +20,8 @@ def test_public_distribution_versions_are_one_contract() -> None:
     assert registry["name"] == "io.github.haoming-luo/agentfem"
     assert registry["version"] == __version__
     assert len(registry["description"]) <= 100
-    assert registry["websiteUrl"] == "https://haoming-luo.github.io/agentfem/"
+    assert registry["websiteUrl"] == "https://agentfem.com/"
+    assert project["project"]["urls"]["Homepage"] == registry["websiteUrl"]
     assert registry["repository"]["id"] == "1370326403"
     assert registry["packages"][0]["identifier"] == "agentfem-mcp"
     assert registry["packages"][0]["version"] == __version__
@@ -32,6 +33,7 @@ def test_mcpb_manifest_tracks_public_server_contract() -> None:
     )
 
     assert manifest["name"] == "agentfem"
+    assert manifest["homepage"] == "https://agentfem.com/"
     assert manifest["version"] == __version__
     assert manifest["server"]["type"] == "uv"
     assert manifest["server"]["mcp_config"]["env"] == {

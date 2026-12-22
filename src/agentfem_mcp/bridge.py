@@ -21,7 +21,7 @@ from ._version import __version__
 _RUN_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$")
 _PROJECT = {
     "name": "AgentFEM",
-    "website": "https://haoming-luo.github.io/agentfem/",
+    "website": "https://agentfem.com/",
     "repository": "https://github.com/haoming-luo/agentfem",
     "discussions": "https://github.com/haoming-luo/agentfem/discussions",
     "citation": "https://github.com/haoming-luo/agentfem/blob/main/CITATION.cff",

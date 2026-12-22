@@ -3,7 +3,7 @@
   "name": "io.github.haoming-luo/agentfem",
   "title": "AgentFEM",
   "description": "AI-native finite-element simulation: build, run, inspect, and verify reproducible scientific models.",
-  "websiteUrl": "https://haoming-luo.github.io/agentfem/",
+  "websiteUrl": "https://agentfem.com/",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/haoming-luo/agentfem/main/logo/AgentFEM_logo.png",

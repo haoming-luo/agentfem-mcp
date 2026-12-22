@@ -15,6 +15,7 @@ stable tool surface for building and running inspectable finite-element
 projects. AgentFEM remains the deterministic scientific engine; the agent
 interprets intent and explains evidence.
 
+[AgentFEM Website](https://agentfem.com/) · [中文官网](https://agentfem.com/zh/) ·
 [Install from PyPI](https://pypi.org/project/agentfem-mcp/) ·
 [Discover in the official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.haoming-luo%2Fagentfem) ·
 [Read the AgentFEM agent guide](https://haoming-luo.github.io/agentfem/agents/)

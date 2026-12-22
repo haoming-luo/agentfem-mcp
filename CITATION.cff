@@ -9,7 +9,7 @@ version: 0.1.0
 date-released: 2026-09-15
 license: Apache-2.0
 repository-code: "https://github.com/haoming-luo/agentfem-mcp"
-url: "https://haoming-luo.github.io/agentfem/"
+url: "https://agentfem.com/"
 preferred-citation:
   type: report
   title: "AgentFEM: An AI-Native Open-Source Platform for Finite-Element Computing"
