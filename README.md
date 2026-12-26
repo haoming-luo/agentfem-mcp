@@ -63,8 +63,12 @@ Or install the lightweight adapter in the active environment:
 python -m pip install agentfem-mcp
 ```
 
-The 0.1.0 lifecycle is acceptance-tested with the public AgentFEM 0.3.3 CLI
-contracts and the current 0.3.7 development line.
+**What should the first run return?** With adapter 0.1.0 and AgentFEM 0.5.4,
+the unmodified `static-solid` template returned **0.427424 mm** for the
+largest absolute displacement component in a local serial check.
+[Reproduce the check and interpret the result](docs/serial-check-054.md).
+The [original acceptance tests](docs/release-evidence.md) covered the
+0.3.3 CLI contracts and the then-current 0.3.7 development line.
 
 Give your agent a project root, not your whole home directory.
 
